@@ -152,7 +152,6 @@ header_pages:
   - tags.html
   - archives.html
   - about.html
-  - resume.html
 
 # Page default value
 defaults:
